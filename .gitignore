@@ -1,0 +1,12 @@
+# 运行时生成的输出文件夹内容（保留目录结构）
+save_pic/*.png
+data/*.mat
+
+# MATLAB 临时文件
+*.asv
+*.m~
+*.mat~
+
+# 系统文件
+Thumbs.db
+Desktop.ini
